@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="ميزانيتي">
+<meta name="theme-color" content="#FBE9F0">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAFcklEQVR4Xu3dvXJbRRTA8ZVGz2AJpwnjghJIwky69FDwAoGCABUxJBlmaOIkDAUFDl9d4rxFnI8yTwAtBUSJBwan4g0uc3VtJ7G1q3uke/aclf6/cZXxyPfuPTq75+xK6f33yS8BmGZQVRUjg6n6jAtiBoHEgYhBIDoQwbQCphXIkTkQzxyUsmDNATGmFaQWpDQ6MB2ZA5SykCNzIJE5aJ8jYsB6FPQ5IMaWPVhzQI5qBfQ5IMdJMMQzB6UsKGUhxoIUqQUpW/aYjswBSlnIUcqCagVy9DlA5oDcIFDKglIWUvQ5QJ8DcvQ5EM8c7KwghgPGSAQHH2pCBJkDUZSyIDggR/scZA7Iud6yX9u+JL8j715cu+f9Eg/19j/8zuG1rm1/6vCqOvTi2k6Hr6bEY7Wy9JERQhn32K97YJ5+ViEyGvWdehr5kxfjK3Os3V7y2eQY5/dLKWvN8Uk8R5lj7cfPrB+UAc93zZa9PbenJth4c8BrdHASzAOn0UHmcMBpbHhakMKbvqcW2Ioa3r/u6Sm8bMwxrbgwvL/VXMf+B9+6uKAJR30OhBCGu1vD3YNAMdevqrpHZ/5Tj8jG0Hw4DEy76+HulvkTqSoHpezowQ2DR+Le6EGdP/59/5bhlRpPK8cjY9WSx6z7tX3n+FuQbgzDn/uGb5d8ZkXGAbsuiGUpO3oYmVBajlrRWt/jZJRszn2YHfYZPbyZergbw/bDVxj5rdVjZREeA9cj2/rtBQ19i4gMo0fJtIETRo9u5n9SnAQrR/YzY8alLDwzWJC+8diysVOuetzyTi1kDkRxEqwsWTti/jqkSMgaG0wrSEwrVeZoxAIyPyymlaIwrcAJMkdR8mYOStlOKZ9EWb/zxT+f/9rpFaf43pUtiHJYHFm/czmEkCdEDNrnSyhXZLwWIvqt9H7+k+fLFhzZI6Oxfvey9rMjcyzGKDIap+5uquYPNt4WYBoZB/Gxs7nADcxAcCCKk2Dzap02/rjwzat/460n38/7J6c7tbP596Wfu33NBplD17HICGHKv7jFglTRychoxP59fjplLZlDSzoCuo8PBfQ5VLR59m1+pyWlhgcbb0tBp7PItIIoStmloPN5JzIHoggOFW06XW1+xxZ9Di3pZ99xZCj1OZSqoMTLaj0Nf2IR0HFk1N/tovL9cmQOXSfjoPPIqOlkDo4Jzqv1d5epRMMr9j6+Pe89zMAB4yWgNVPTIV1A6+ShZ++jbb0Xp5RdjOm3lqlGRghkjsUZ5Y+9i4o5o8GaowvZ42Pv4g9dXPesBanWYmbVNPNL67ODc3ueJSwOMwfR0SHlJcjz8193eLEzsSBFFGuOsmTN8/Q5ipI1NphWkJpWdA4RQUXeh0UpW5K8swrTCpLTCsNTjrwPy+C/8Xr23tVynoYjk3HTOdUTeVlK2XLkTRt8yh4pBtNKCNWzc1d4LCKTEcs6p4TAtFKK7HNKPa3kjsbD+B+fJXm0NT57xeQxWXw04fBGx2eIj9nqUTIJjYpd2QJYzCgTxuc5xme+KuDp2LEdn97Td760u/eXTv/2k4fL8GP8rv3bxjhzHPEwFn44GY3e07cVvwJ3Dqd/V/lKzVKMfSTyRu8vZ8Fx5M1VihInk/sxfoMD5vhOMER5WZDCIbbsQeaAHB9qQhTTCuLBYbarA/coZcGCFHL0OcCCFHKUsiBzQI5SFlQrkKPPATIH5OhzIFWtsLuC6cgcoM8BOfocSGQOu8/pwjlOgoE+B+TokILMATn6HIhXKzRIEcNJMCSCg60VRLDmANUK5OhzgMwBOfZWkOhzUK6AagVSTCtgQQo5SlmQOSBH+xyJUpY9e1DKQopSFixIIcdJMMQXpGytgAUpxP4H3NT/2pxcPcUAAAAASUVORK5CYII=">
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAFcklEQVR4Xu3dvXJbRRTA8ZVGz2AJpwnjghJIwky69FDwAoGCABUxJBlmaOIkDAUFDl9d4rxFnI8yTwAtBUSJBwan4g0uc3VtJ7G1q3uke/aclf6/cZXxyPfuPTq75+xK6f33yS8BmGZQVRUjg6n6jAtiBoHEgYhBIDoQwbQCphXIkTkQzxyUsmDNATGmFaQWpDQ6MB2ZA5SykCNzIJE5aJ8jYsB6FPQ5IMaWPVhzQI5qBfQ5IMdJMMQzB6UsKGUhxoIUqQUpW/aYjswBSlnIUcqCagVy9DlA5oDcIFDKglIWUvQ5QJ8DcvQ5EM8c7KwghgPGSAQHH2pCBJkDUZSyIDggR/scZA7Iud6yX9u+JL8j715cu+f9Eg/19j/8zuG1rm1/6vCqOvTi2k6Hr6bEY7Wy9JERQhn32K97YJ5+ViEyGvWdehr5kxfjK3Os3V7y2eQY5/dLKWvN8Uk8R5lj7cfPrB+UAc93zZa9PbenJth4c8BrdHASzAOn0UHmcMBpbHhakMKbvqcW2Ioa3r/u6Sm8bMwxrbgwvL/VXMf+B9+6uKAJR30OhBCGu1vD3YNAMdevqrpHZ/5Tj8jG0Hw4DEy76+HulvkTqSoHpezowQ2DR+Le6EGdP/59/5bhlRpPK8cjY9WSx6z7tX3n+FuQbgzDn/uGb5d8ZkXGAbsuiGUpO3oYmVBajlrRWt/jZJRszn2YHfYZPbyZergbw/bDVxj5rdVjZREeA9cj2/rtBQ19i4gMo0fJtIETRo9u5n9SnAQrR/YzY8alLDwzWJC+8diysVOuetzyTi1kDkRxEqwsWTti/jqkSMgaG0wrSEwrVeZoxAIyPyymlaIwrcAJMkdR8mYOStlOKZ9EWb/zxT+f/9rpFaf43pUtiHJYHFm/czmEkCdEDNrnSyhXZLwWIvqt9H7+k+fLFhzZI6Oxfvey9rMjcyzGKDIap+5uquYPNt4WYBoZB/Gxs7nADcxAcCCKk2Dzap02/rjwzat/460n38/7J6c7tbP596Wfu33NBplD17HICGHKv7jFglTRychoxP59fjplLZlDSzoCuo8PBfQ5VLR59m1+pyWlhgcbb0tBp7PItIIoStmloPN5JzIHoggOFW06XW1+xxZ9Di3pZ99xZCj1OZSqoMTLaj0Nf2IR0HFk1N/tovL9cmQOXSfjoPPIqOlkDo4Jzqv1d5epRMMr9j6+Pe89zMAB4yWgNVPTIV1A6+ShZ++jbb0Xp5RdjOm3lqlGRghkjsUZ5Y+9i4o5o8GaowvZ42Pv4g9dXPesBanWYmbVNPNL67ODc3ueJSwOMwfR0SHlJcjz8193eLEzsSBFFGuOsmTN8/Q5ipI1NphWkJpWdA4RQUXeh0UpW5K8swrTCpLTCsNTjrwPy+C/8Xr23tVynoYjk3HTOdUTeVlK2XLkTRt8yh4pBtNKCNWzc1d4LCKTEcs6p4TAtFKK7HNKPa3kjsbD+B+fJXm0NT57xeQxWXw04fBGx2eIj9nqUTIJjYpd2QJYzCgTxuc5xme+KuDp2LEdn97Td760u/eXTv/2k4fL8GP8rv3bxjhzHPEwFn44GY3e07cVvwJ3Dqd/V/lKzVKMfSTyRu8vZ8Fx5M1VihInk/sxfoMD5vhOMER5WZDCIbbsQeaAHB9qQhTTCuLBYbarA/coZcGCFHL0OcCCFHKUsiBzQI5SFlQrkKPPATIH5OhzIFWtsLuC6cgcoM8BOfocSGQOu8/pwjlOgoE+B+TokILMATn6HIhXKzRIEcNJMCSCg60VRLDmANUK5OhzgMwBOfZWkOhzUK6AagVSTCtgQQo5SlmQOSBH+xyJUpY9e1DKQopSFixIIcdJMMQXpGytgAUpxP4H3NT/2pxcPcUAAAAASUVORK5CYII=">
+<title>ميزانيتي</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: friendly personal money app, calm and clear
+   IDEA: a pocket wallet — each budget card is a pocket of cash
+   PICTURE: the live cards and bars themselves
+   COLOUR+TYPE: Figma pink #E0306E on soft blush, purple for flexible, green for savings; IBM Plex Sans Arabic
+   LAYOUT: phone app — scrolling cards, floating tab bar, bottom sheet */
+:root{color-scheme:light dark;
+--bg1:light-dark(#FBE9F0,#1a1216);--bg2:light-dark(#EEF0F7,#121318);
+--card:light-dark(#fff,#24222a);--tile:light-dark(#F2F3F5,#2f2c35);--track:light-dark(#EEF0F3,#3a3640);
+--ink:light-dark(#1C1C1E,#F4F2F6);--gray:light-dark(#7d828b,#a5a2ad);--div:light-dark(#E9EBEF,#3a3640);
+--pink:#E0306E;--pinkSoft:light-dark(#FCE4EC,#4a2232);--coral:#F26B5B;--green:light-dark(#1f9d5e,#3fd08a);
+--purple:light-dark(#7C5CFA,#a18cff);--purpleSoft:light-dark(#EEE9FF,#2f2950);
+--sh:0 4px 16px rgba(0,0,0,.06);--shS:0 6px 24px rgba(0,0,0,.12)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%}
+body{background:linear-gradient(160deg,var(--bg1),var(--bg2)) fixed;color:var(--ink);font:16px/1.5 "IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip;-webkit-user-select:none;user-select:none}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;padding:0}
+input{font:inherit;font-size:16px;color:var(--ink)}
+button:focus-visible,input:focus-visible{outline:2px solid var(--pink);outline-offset:2px}
+.app{max-width:480px;margin:0 auto;padding:calc(env(safe-area-inset-top) + 14px) 16px calc(env(safe-area-inset-bottom) + 130px)}
+.ph{padding:4px 2px 10px}.ph small{color:var(--gray);font-size:14px}.ph h1{margin:0;font-size:30px;line-height:1.15}
+.sec{display:flex;justify-content:space-between;align-items:center;margin:18px 2px 8px}.sec h2{margin:0;font-size:18px}.sec span{font-size:13px;color:var(--gray)}
+.card{background:var(--card);border-radius:20px;padding:16px;box-shadow:var(--sh);margin-bottom:12px}
+.card.flex{box-shadow:var(--sh),inset 0 0 0 1px light-dark(#D9CFFF,#4b3f8a)}
+.card.total{background:linear-gradient(180deg,var(--card),light-dark(#FDE1EB,#3a1f2b));box-shadow:var(--sh),inset 0 0 0 1px light-dark(#F8C9D9,#5a2b3d)}
+.hd{display:flex;align-items:center;gap:10px}.hd .t{flex:1}.hd b{font-size:16px;display:block}.hd small{font-size:13px;color:var(--gray)}
+.hd .side{font-size:13px;color:var(--gray);white-space:nowrap}
+.ic{width:42px;height:42px;border-radius:12px;background:var(--tile);display:grid;place-items:center;font-size:21px;flex:none}
+.amt{display:flex;align-items:baseline;gap:6px;margin:12px 0 8px;flex-wrap:wrap}
+.num{font-weight:700;font-size:26px;white-space:nowrap;font-variant-numeric:tabular-nums;direction:ltr;unicode-bidi:isolate}.num i{font-style:normal;font-size:.55em;font-weight:500;margin-left:4px}
+.amt small{color:var(--gray);font-size:13px}
+.bar{height:8px;border-radius:4px;background:var(--track);overflow:hidden}.bar>div{height:100%;border-radius:4px;background:var(--pink);transition:width .4s ease}
+.ft{display:flex;justify-content:space-between;align-items:center;margin-top:12px}
+.ft .info{font-size:12.5px;color:var(--gray);line-height:1.45}
+.rb{display:flex;gap:8px}
+.rnd{width:44px;height:44px;border-radius:22px;font-size:22px;font-weight:700;display:grid;place-items:center;background:var(--card);box-shadow:inset 0 0 0 1.5px var(--div)}
+.rnd.add{background:var(--pinkSoft);color:var(--pink);box-shadow:none}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.stat{background:var(--tile);border-radius:14px;padding:10px 12px}.stat small{color:var(--gray);font-size:12.5px;display:block}.stat .num{font-size:17px}
+.row{display:flex;justify-content:space-between;align-items:center;padding:7px 0;font-size:14.5px}
+.row .l{color:var(--gray);display:flex;align-items:center;gap:7px}.row .num{font-size:15px;font-weight:500}
+.dot{width:8px;height:8px;border-radius:4px}
+hr{border:0;height:1px;background:var(--div);margin:10px 0}
+.pills{display:flex;gap:8px;margin-top:12px}
+.pill{flex:1;height:46px;border-radius:12px;font-weight:500;font-size:15px;display:flex;align-items:center;justify-content:center;gap:6px}
+.pill.out{background:var(--card);box-shadow:inset 0 0 0 1.5px light-dark(#F3B7CB,#6a3347);color:var(--pink)}
+.pill.in{background:var(--pinkSoft);color:var(--pink)}
+.hist .h{display:flex;align-items:center;gap:10px;padding:9px 0;border-top:1px solid var(--div)}.hist .h:first-of-type{border:0}
+.hist .h .t{flex:1}.hist .h b{display:block;font-size:14px;font-weight:500}.hist .h small{font-size:12px;color:var(--gray)}
+.hist .ic{width:38px;height:38px;font-size:18px}
+.pos{color:var(--green)}.neg{color:var(--coral)}
+.empty{color:var(--gray);font-size:14px;text-align:center;padding:12px 0}
+.link{color:var(--pink);font-size:13px;font-weight:500}
+/* tab bar + fab */
+.tabs{position:fixed;inset-inline:0;bottom:calc(env(safe-area-inset-bottom) + 14px);margin:0 auto;width:min(448px,calc(100% - 32px));background:var(--card);border-radius:36px;box-shadow:var(--shS);display:flex;justify-content:space-around;padding:8px 10px;z-index:5}
+.tab{display:flex;flex-direction:column;align-items:center;gap:1px;font-size:11px;font-weight:500;color:var(--gray);width:76px}
+.tab span{width:40px;height:40px;border-radius:20px;display:grid;place-items:center;font-size:19px}
+.tab.on{color:var(--pink);font-weight:700}.tab.on span{background:var(--pinkSoft)}
+.fab{position:fixed;bottom:calc(env(safe-area-inset-bottom) + 96px);left:max(20px,calc(50% - 220px));width:60px;height:60px;border-radius:30px;background:linear-gradient(#F06292,#D81B60);color:#fff;font-size:34px;line-height:1;box-shadow:0 8px 18px rgba(224,48,110,.38);z-index:5}
+/* sheet */
+.dim{position:fixed;inset:0;background:rgba(0,0,0,.38);opacity:0;pointer-events:none;transition:opacity .25s;z-index:10}
+.sheet{position:fixed;inset-inline:0;bottom:0;margin:0 auto;max-width:480px;background:var(--card);border-radius:28px 28px 0 0;padding:10px 20px calc(env(safe-area-inset-bottom) + 22px);transform:translateY(105%);transition:transform .3s cubic-bezier(.2,.8,.2,1);z-index:11;max-height:92vh;overflow-y:auto;box-shadow:var(--shS)}
+.open .dim{opacity:1;pointer-events:auto}.open .sheet{transform:none}
+.grab{width:40px;height:5px;border-radius:3px;background:var(--div);margin:0 auto 10px}
+.sht{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.sht b{font-size:18px}
+.x{width:36px;height:36px;border-radius:18px;background:var(--tile);font-size:15px}
+.lbl{font-size:13px;color:var(--gray);font-weight:500;margin:14px 0 6px}
+.seg{display:flex;flex-wrap:wrap;gap:4px;background:var(--tile);border-radius:14px;padding:4px}
+.seg button{flex:1 1 30%;min-height:42px;border-radius:11px;font-size:13.5px;font-weight:500;padding:4px 6px}
+.seg.mode button{flex:1;font-size:15px}
+.seg button.on{background:var(--card);box-shadow:inset 0 0 0 1.5px var(--pink),var(--sh)}
+.step{display:flex;align-items:center;justify-content:space-between;background:var(--tile);border-radius:16px;padding:8px}
+.step button{width:46px;height:46px;border-radius:23px;background:var(--card);font-size:24px;font-weight:700}
+.step .plus{color:var(--pink)}
+.step input{width:100%;text-align:center;border:0;background:none;font-size:30px;font-weight:700;padding:0;-webkit-user-select:text;user-select:text}
+.quick{display:flex;gap:8px;margin-top:10px}.quick button{flex:1;height:40px;border-radius:12px;background:var(--card);box-shadow:inset 0 0 0 1.5px var(--div);font-size:14px}
+.note{font-size:13px;color:var(--gray);margin-top:10px;min-height:20px}.note.err{color:var(--coral)}
+.go{width:100%;height:52px;border-radius:16px;background:linear-gradient(#F06292,#D81B60);color:#fff;font-weight:700;font-size:17px;margin-top:8px;box-shadow:0 8px 18px rgba(224,48,110,.3)}
+.cancel{display:block;margin:12px auto 0;color:var(--gray);font-size:15px;padding:6px 16px}
+/* settings */
+.field{display:grid;grid-template-columns:44px 1fr 110px 40px;gap:8px;align-items:center;padding:8px 0;border-top:1px solid var(--div)}
+.field:first-of-type{border:0}
+.field input{height:42px;border-radius:10px;border:0;background:var(--tile);padding:0 10px;width:100%;-webkit-user-select:text;user-select:text}
+.field input.e{text-align:center;font-size:20px;padding:0}
+.del{height:40px;border-radius:10px;color:var(--coral);font-size:18px}
+.btn{width:100%;height:46px;border-radius:12px;background:var(--pinkSoft);color:var(--pink);font-weight:500;margin-top:10px}
+.btn.plain{background:var(--tile);color:var(--ink)}
+.chk{display:flex;align-items:center;gap:8px;font-size:14px;margin-top:8px}
+.help{font-size:13.5px;color:var(--gray);line-height:1.7}
+textarea{width:100%;height:110px;border-radius:12px;border:0;background:var(--tile);padding:10px;font:13px/1.4 ui-monospace,monospace;color:var(--ink);direction:ltr;-webkit-user-select:text;user-select:text}
+.toast{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom) + 170px);transform:translate(-50%,20px);opacity:0;pointer-events:none;background:var(--ink);color:var(--card);border-radius:14px;padding:10px 14px;font-size:14px;display:flex;gap:14px;align-items:center;transition:.25s;z-index:20;white-space:nowrap}
+.toast.show{opacity:1;transform:translate(-50%,0);pointer-events:auto}.toast button{color:#ff8fb5;font-weight:700}
+.view{display:none}.view.on{display:block;animation:fade .25s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+.tap{cursor:pointer;transition:transform .12s}.tap:active{transform:scale(.985)}
+.chev{font-size:22px;transform:scaleX(-1);color:var(--gray)}
+.flexc{color:var(--purple)}
+.rowbtn{width:100%;text-align:inherit;cursor:pointer}
+.wrap .dim{z-index:10}.wrap .sheet{z-index:11}.wrap.top .dim{z-index:12}.wrap.top .sheet{z-index:13}
+.txt{width:100%;height:46px;border:0;border-radius:12px;background:var(--tile);padding:0 12px;-webkit-user-select:text;user-select:text}
+.tdel{width:30px;height:30px;border-radius:15px;color:var(--gray);font-size:12px;flex:none;background:var(--tile)}
+.field.nob{grid-template-columns:44px 1fr 40px}
+.hist .h .t small{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+</style>
+</head>
+<body>
+<div class="app">
+  <section class="view on" id="v-home"></section>
+  <section class="view" id="v-acc"></section>
+  <section class="view" id="v-set"></section>
+</div>
+
+<button class="fab" id="fab" aria-label="إضافة أو سحب">+</button>
+<nav class="tabs">
+  <button class="tab" data-v="set"><span>⚙️</span>الإعدادات</button>
+  <button class="tab" data-v="acc"><span>💳</span>الحسابات</button>
+  <button class="tab on" data-v="home"><span>🏠</span>الرئيسية</button>
+</nav>
+
+<div id="detailWrap" class="wrap">
+  <div class="dim" data-close="detail"></div>
+  <div class="sheet" role="dialog" aria-label="تفاصيل البطاقة">
+    <div class="grab"></div>
+    <div id="detail"></div>
+  </div>
+</div>
+
+<div id="sheetWrap" class="wrap top">
+  <div class="dim" id="dim"></div>
+  <div class="sheet" role="dialog" aria-label="إضافة أو سحب أموال">
+    <div class="grab"></div>
+    <div class="sht"><b>إضافة أو سحب أموال</b><button class="x" id="x" aria-label="إغلاق">✕</button></div>
+    <div class="seg mode" id="mode">
+      <button data-m="add">إضافة +</button>
+      <button data-m="out">سحب −</button>
+    </div>
+    <div class="lbl">البطاقة / الحساب</div>
+    <div class="seg" id="accs"></div>
+    <div class="lbl">المبلغ (AED)</div>
+    <div class="step">
+      <button class="plus" id="plus" aria-label="زيادة">+</button>
+      <input id="amount" inputmode="decimal" aria-label="المبلغ">
+      <button id="minus" aria-label="نقص">−</button>
+    </div>
+    <div class="quick" id="quick"></div>
+    <div class="lbl">الوصف — على ماذا؟</div>
+    <input class="txt" id="noteIn" maxlength="60" placeholder="مثلاً: غداء، بنزين، فاتورة الكهرباء" aria-label="الوصف">
+    <div class="note" id="note"></div>
+    <button class="go" id="go">تأكيد</button>
+    <button class="cancel" id="cancel">إلغاء</button>
+  </div>
+</div>
+<div class="toast" id="toast"><span id="toastMsg"></span><button id="undo">تراجع</button></div>
+
+<script>
+{
+const CUR = "AED", KEY = "budget-app-v1", STEP = 100, QUICK = [100, 500, 1000, 5000];
+const MONTHS = ["يناير","فبراير","مارس","أبريل","مايو","يونيو","يوليو","أغسطس","سبتمبر","أكتوبر","نوفمبر","ديسمبر"];
+const now = () => new Date();
+
+/* sample data from the Figma script, spread across the current month */
+function SAMPLE() {
+  const d = now(), y = d.getFullYear(), m = d.getMonth(), td = d.getDate();
+  const at = (day, h) => new Date(y, m, Math.min(day, td), h, 15).getTime();
+  const cards = [
+    { id:"c1", name:"ترفيه", emoji:"🎬", budget:600, type:"fixed" },
+    { id:"c2", name:"بترول", emoji:"⛽", budget:1000, type:"fixed" },
+    { id:"c3", name:"مدخرات", emoji:"💰", budget:600, type:"fixed" },
+    { id:"c4", name:"ضروريات", emoji:"🛒", budget:1200, type:"fixed" },
+    { id:"c5", name:"ضروريات قصوى", emoji:"🚨", budget:600, type:"fixed" },
+    { id:"flex", name:"مرنة", emoji:"🔄", budget:0, type:"flex" }
+  ];
+  const T = [
+    ["c1","سينما",80,3,20],["c1","اشتراك نتفلكس",45,5,9],["c1","بولينغ مع الأصدقاء",75,14,19],["c1","ألعاب",50,22,21],
+    ["c2","بنزين أدنوك",120,2,8],["c2","بنزين",100,7,18],["c2","بنزين إينوك",110,12,8],["c2","غسيل السيارة",90,16,11],["c2","بنزين",100,21,17],["c2","بنزين",100,27,8],
+    ["c3","تحويل إلى حساب التوفير",600,1,10],
+    ["c4","كارفور",250,2,12],["c4","لولو",180,6,19],["c4","صيدلية",60,8,13],["c4","خضار وفواكه",90,11,18],["c4","مخبز",40,15,8],["c4","كارفور",160,19,20],["c4","ماء وغاز",70,23,10],["c4","منظفات",80,26,17],
+    ["c5","زيارة الطبيب",100,9,16],["c5","دواء",50,9,17],
+    ["flex","هدية عيد ميلاد",150,10,15],["flex","عشاء في مطعم",90,18,21],["flex","ملابس",60,25,14]
+  ];
+  const history = T.map(([id, note, a, day, h], i) => {
+    const c = cards.find(x => x.id === id);
+    return { k: "s" + i, id, note, amount: -a, ts: at(day, h), label: "سحب من " + c.name, emoji: c.emoji };
+  });
+  history.push({ k:"sv", id:"savings", note:"تحويل شهري", amount:600, ts: at(1, 10), label:"إيداع في حساب التوفير", emoji:"🏦" });
+  history.sort((a, b) => b.ts - a.ts);
+  cards.forEach(c => { c.balance = c.type === "flex" ? 1000 : c.budget; });
+  history.forEach(hh => { const c = cards.find(x => x.id === hh.id); if (c) c.balance += hh.amount; });
+  return { v: 2, cards, savings: { balance: 18000, goal: 25000 }, history, sample: true };
+}
+
+let S;
+try { S = JSON.parse(localStorage.getItem(KEY)) } catch (e) {}
+if (S && S.v !== 2) {
+  if (S.sample || !Array.isArray(S.cards)) S = null;
+  else {
+    S.v = 2; S.history = S.history || [];
+    S.history.forEach((h, i) => {
+      h.k = h.k || "o" + i;
+      if (!h.id) { const c = S.cards.find(c => h.label && h.label.endsWith(c.name)); h.id = c ? c.id : (h.label || "").includes("التوفير") ? "savings" : null; }
+    });
+    S.cards.forEach(c => delete c.tx);
+  }
+}
+if (!S || !Array.isArray(S.cards)) S = SAMPLE();
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)) } catch (e) {} };
+
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" })[c]);
+const fmt = n => (n < 0 ? "-" : "") + Math.abs(Math.round(n * 100) / 100).toLocaleString("en-US", { maximumFractionDigits: 2 });
+const money = (n, cls = "") => `<span class="num ${cls}">${fmt(n)}<i>${CUR}</i></span>`;
+const pct = (v, m) => m > 0 ? Math.max(0, Math.min(100, v / m * 100)) : 0;
+const bar = (v, m, col) => `<div class="bar"><div style="width:${pct(v, m)}%;background:${col}"></div></div>`;
+const txLabel = n => n === 0 ? "لا معاملات هذا الشهر" : n === 1 ? "معاملة واحدة" : n === 2 ? "معاملتان" : n <= 10 ? n + " معاملات" : n + " معاملة";
+const daysLabel = n => n <= 0 ? "آخر يوم في الشهر" : n === 1 ? "يوم واحد متبقي" : n === 2 ? "يومان متبقيان" : n <= 10 ? n + " أيام متبقية" : n + " يومًا متبقيًا";
+const monthLabel = () => MONTHS[now().getMonth()] + " " + now().getFullYear();
+const daysLeft = () => { const d = now(); return new Date(d.getFullYear(), d.getMonth() + 1, 0).getDate() - d.getDate(); };
+const when = h => {
+  if (!h.ts) return h.date || "";
+  const d = new Date(h.ts), hr = d.getHours(), mn = String(d.getMinutes()).padStart(2, "0");
+  return d.getDate() + " " + MONTHS[d.getMonth()] + " · " + ((hr % 12) || 12) + ":" + mn + (hr < 12 ? " ص" : " م");
+};
+const thisMonth = ts => { if (!ts) return false; const a = new Date(ts), b = now(); return a.getFullYear() === b.getFullYear() && a.getMonth() === b.getMonth(); };
+const monthTx = id => S.history.filter(h => h.id === id && thisMonth(h.ts));
+const spentOf = id => -monthTx(id).filter(h => h.amount < 0).reduce((s, h) => s + h.amount, 0);
+const addedOf = id => monthTx(id).filter(h => h.amount > 0).reduce((s, h) => s + h.amount, 0);
+
+const fixed = () => S.cards.filter(c => c.type === "fixed");
+const flex = () => S.cards.filter(c => c.type === "flex");
+const sum = (a, k) => a.reduce((s, c) => s + (+c[k] || 0), 0);
+const totals = () => {
+  const fb = sum(fixed(), "budget"), month = sum(fixed(), "balance"), fl = sum(flex(), "balance");
+  return { fb, month, spent: fb - month, fl, grand: month + fl + S.savings.balance };
+};
+const findAcc = id => id === "savings" ? { id:"savings", name:"حساب التوفير", emoji:"🏦", type:"savings", balance:S.savings.balance, budget:S.savings.goal } : S.cards.find(c => c.id === id);
+
+/* ---------- views ---------- */
+function cardHTML(c) {
+  const isFlex = c.type === "flex", n = monthTx(c.id).length;
+  const col = c.balance <= 0 ? "var(--coral)" : "var(--pink)";
+  return `<div class="card tap ${isFlex ? "flex" : ""}" data-card="${c.id}" role="button" tabindex="0" aria-label="عرض معاملات ${esc(c.name)}">
+    <div class="hd"><div class="ic" style="${isFlex ? "background:var(--purpleSoft)" : ""}">${esc(c.emoji)}</div>
+      <div class="t"><b>${esc(c.name)}</b>${isFlex ? "<small>بدون حد — رصيدك المتاح فقط</small>" : ""}</div>
+      <span class="side chev">‹</span></div>
+    ${isFlex
+      ? `<div class="amt">${money(c.balance, c.balance < 0 ? "neg" : "flexc")}<small>الرصيد المتاح</small></div>`
+      : `<div class="amt">${money(c.balance, c.balance < 0 ? "neg" : "")}<small>متبقي من ${fmt(c.budget)} ${CUR}</small></div>${bar(c.balance, c.budget, col)}`}
+    <div class="ft"><div class="info">${txLabel(n)}<br>${isFlex ? "صُرف هذا الشهر " + fmt(spentOf(c.id)) + " " + CUR : daysLabel(daysLeft())}</div>
+      <div class="rb"><button class="rnd add" data-open="add" data-id="${c.id}" aria-label="إضافة إلى ${esc(c.name)}">+</button>
+      <button class="rnd" data-open="out" data-id="${c.id}" aria-label="سحب من ${esc(c.name)}">−</button></div></div>
+  </div>`;
+}
+
+function renderHome() {
+  const t = totals();
+  document.getElementById("v-home").innerHTML = `
+    <div class="ph"><small>أهلاً 👋</small><h1>ميزانيتي</h1></div>
+    <div class="card">
+      <div class="hd"><div class="ic">📊</div><div class="t"><b>ميزانية الشهر</b><small>المصاريف الثابتة ${fmt(t.fb)} ${CUR}</small></div><span class="side">${monthLabel()}</span></div>
+      <div class="amt">${money(t.spent)}<small>مصروف من ${fmt(t.fb)} ${CUR}</small></div>
+      ${bar(t.spent, t.fb, "var(--pink)")}
+      <div class="stats">
+        <div class="stat"><small>المتبقي (هذا الشهر)</small>${money(t.month, "pos")}</div>
+        <div class="stat"><small>المرنة</small>${money(t.fl, "flexc")}</div>
+      </div>
+    </div>
+    <div class="sec"><h2>بطاقات الميزانية</h2><span>اضغط على البطاقة لعرض معاملاتها</span></div>
+    ${S.cards.length ? S.cards.map(cardHTML).join("") : '<div class="card empty">لا توجد بطاقات بعد. أضف بطاقة من الإعدادات.</div>'}
+    ${S.sample ? '<p class="help" style="text-align:center">هذه أرقام تجريبية — عدّلها من الإعدادات أو امسحها وابدأ من الصفر.</p>' : ""}`;
+}
+
+const txRow = (h, withDel) => `<div class="h">
+    <div class="ic">${h.amount >= 0 ? "↑" : esc(h.emoji || "↓")}</div>
+    <div class="t"><b>${esc(h.note || (h.amount >= 0 ? "إضافة" : "سحب"))}</b><small>${esc(h.note ? h.label : "")}${h.note ? " · " : ""}${esc(when(h))}</small></div>
+    <span class="num ${h.amount >= 0 ? "pos" : "neg"}" style="font-size:15px">${h.amount >= 0 ? "+" : "−"}${fmt(Math.abs(h.amount))}<i>${CUR}</i></span>
+    ${withDel ? `<button class="tdel" data-deltx="${esc(h.k)}" aria-label="حذف المعاملة">✕</button>` : ""}
+  </div>`;
+
+let showAll = false;
+function renderAcc() {
+  const t = totals(), sv = S.savings, p = Math.round(pct(sv.balance, sv.goal));
+  const h = S.history.slice(0, showAll ? 300 : 6);
+  document.getElementById("v-acc").innerHTML = `
+    <div class="ph"><small>كل أموالك في مكان واحد</small><h1>الحسابات</h1></div>
+    <div class="card total">
+      <div class="hd"><div class="ic">🧮</div><div class="t"><b>المجموع الكلي</b><small>هذا الشهر + المرنة + المدخرات</small></div><span class="side">${monthLabel()}</span></div>
+      <div class="amt" style="font-size:1.2em">${money(t.grand, "pos")}</div>
+      <hr>
+      <div class="row"><span class="l"><span class="dot" style="background:var(--pink)"></span>هذا الشهر</span>${money(t.month)}</div>
+      <div class="row"><span class="l"><span class="dot" style="background:var(--purple)"></span>المرنة</span>${money(t.fl)}</div>
+      <div class="row"><span class="l"><span class="dot" style="background:var(--green)"></span>المدخرات</span>${money(sv.balance)}</div>
+    </div>
+    <div class="card">
+      <div class="hd"><div class="ic">🗓️</div><div class="t"><b>هذا الشهر</b><small>مجموع المتبقي في بطاقات الميزانية</small></div><span class="side">${daysLabel(daysLeft())}</span></div>
+      <div class="amt">${money(t.month)}<small>من ${fmt(t.fb)} ${CUR}</small></div>
+      <hr>
+      ${fixed().map(c => `<button class="row rowbtn" data-card="${c.id}"><span class="l">${esc(c.emoji)} ${esc(c.name)}</span>${money(c.balance, c.balance < 0 ? "neg" : "")}</button>`).join("") || '<div class="empty">لا توجد بطاقات ثابتة</div>'}
+    </div>
+    <div class="card tap" data-card="savings" role="button" tabindex="0">
+      <div class="hd"><div class="ic">🏦</div><div class="t"><b>حساب التوفير <span style="color:var(--green)">✓</span></b><small>الهدف ${fmt(sv.goal)} ${CUR}</small></div><span class="side" style="color:var(--pink);font-weight:700;font-size:16px">${p}%</span></div>
+      <div class="amt">${money(sv.balance, "pos")}<small>/ ${fmt(sv.goal)} ${CUR}</small></div>
+      ${bar(sv.balance, sv.goal, "var(--green)")}
+      <div class="pills"><button class="pill in" data-open="add" data-id="savings">إضافة +</button><button class="pill out" data-open="out" data-id="savings">سحب −</button></div>
+    </div>
+    <div class="card hist">
+      <div class="sec" style="margin:0 0 6px"><h2 style="font-size:16px">سجل الحركات</h2>${S.history.length > 6 ? `<button class="link" id="all">${showAll ? "عرض أقل" : "عرض الكل"}</button>` : ""}</div>
+      ${h.map(x => txRow(x, false)).join("") || '<div class="empty">لا حركات بعد</div>'}
+    </div>`;
+}
+
+function renderSet() {
+  const row = c => `<div class="field ${c.type === "flex" ? "nob" : ""}" data-id="${c.id}">
+      <input class="e" value="${esc(c.emoji)}" data-k="emoji" aria-label="رمز">
+      <input value="${esc(c.name)}" data-k="name" aria-label="اسم البطاقة">
+      ${c.type === "flex" ? "" : `<input value="${c.budget}" data-k="budget" inputmode="decimal" aria-label="الميزانية الشهرية">`}
+      <button class="del" data-del="${c.id}" aria-label="حذف ${esc(c.name)}">🗑</button></div>`;
+  document.getElementById("v-set").innerHTML = `
+    <div class="ph"><small>بطاقاتك وأرقامك</small><h1>الإعدادات</h1></div>
+    <div class="card">
+      <b>البطاقات الثابتة</b><p class="help" style="margin:2px 0 6px">الرمز · الاسم · الميزانية الشهرية (${CUR})</p>
+      ${fixed().map(row).join("")}
+      <button class="btn" data-addcard="fixed">+ بطاقة ثابتة جديدة</button>
+    </div>
+    <div class="card">
+      <b>المرنة</b><p class="help" style="margin:2px 0 6px">بدون حد شهري — تعرض رصيدك المتاح فقط، ولا تُحسب في هذا الشهر. أضف إليها المال متى شئت.</p>
+      ${flex().map(c => row(c) + `<div class="field" style="grid-template-columns:1fr 130px" data-id="${c.id}"><span class="help">الرصيد الحالي</span><input value="${c.balance}" data-k="balance" inputmode="decimal" aria-label="رصيد المرنة"></div>`).join("")}
+      ${flex().length ? '<p class="help" style="margin:6px 0 0">تعديل الرصيد هنا لا يظهر في سجل الحركات.</p>' : '<button class="btn" data-addcard="flex">+ بطاقة مرنة</button>'}
+    </div>
+    <div class="card">
+      <b>حساب التوفير</b>
+      <div class="field" style="grid-template-columns:1fr 130px"><span class="help">الهدف</span><input id="goal" value="${S.savings.goal}" inputmode="decimal"></div>
+      <div class="field" style="grid-template-columns:1fr 130px"><span class="help">الرصيد الحالي</span><input id="sbal" value="${S.savings.balance}" inputmode="decimal"></div>
+      <p class="help" style="margin:6px 0 0">تعديل الرصيد هنا لا يظهر في سجل الحركات.</p>
+    </div>
+    <div class="card">
+      <b>شهر جديد</b>
+      <p class="help" style="margin:4px 0">يعيد كل بطاقة ثابتة إلى ميزانيتها الكاملة. المرنة وحساب التوفير يبقيان كما هما، وسجل المعاملات القديم يبقى محفوظًا.</p>
+      <label class="chk"><input type="checkbox" id="carry"> انقل المتبقي من البطاقات الثابتة إلى حساب التوفير</label>
+      <button class="btn" id="newMonth">بدء شهر جديد</button>
+      <div id="nmConfirm"></div>
+    </div>
+    <div class="card">
+      <b>نسخة احتياطية</b>
+      <p class="help" style="margin:4px 0">بياناتك محفوظة على هذا الجهاز فقط. انسخ النص واحفظه، أو الصق نسخة سابقة ثم اضغط استعادة.</p>
+      <textarea id="bk" aria-label="نسخة احتياطية"></textarea>
+      <div class="pills"><button class="pill in" id="copy">نسخ</button><button class="pill out" id="restore">استعادة</button></div>
+      <div class="note" id="bkNote"></div>
+      <button class="btn plain" id="reset">مسح كل شيء والبدء من الصفر</button>
+    </div>
+    <div class="card help">
+      <b style="color:var(--ink)">إضافة التطبيق إلى الشاشة الرئيسية</b><br>
+      افتح هذه الصفحة في Safari ← زر المشاركة <b>⬆︎</b> ← <b>إضافة إلى الشاشة الرئيسية</b>.
+    </div>
+    <div class="card" id="adjCard"></div>`;
+  renderAdj();
+}
+
+/* ---------- silent balance edit (not logged) ---------- */
+const adj = { id: null, val: 0 };
+function renderAdj() {
+  const box = $("adjCard"); if (!box) return;
+  const ids = S.cards.map(c => c.id).concat("savings");
+  if (!ids.includes(adj.id)) adj.id = (S.cards.find(c => c.type === "flex") || {}).id || "savings";
+  const a = findAcc(adj.id);
+  adj.val = a.balance;
+  box.innerHTML = `
+    <b>تعديل الرصيد مباشرة</b>
+    <p class="help" style="margin:4px 0 8px">اختر البطاقة أو الحساب، ثم زِد المبلغ أو أنقصه أو اكتب الرصيد الجديد واضغط حفظ. هذا التعديل لا يظهر في سجل الحركات ولا يُحسب كمعاملة.</p>
+    <div class="seg">${ids.map(id => { const x = findAcc(id); return `<button data-adj="${id}" class="${id === adj.id ? "on" : ""}">${esc(x.emoji)} ${esc(x.name)}</button>`; }).join("")}</div>
+    <div class="lbl">الرصيد الجديد (${CUR}) — الحالي: ${fmt(a.balance)}</div>
+    <div class="step">
+      <button class="plus" id="adjPlus" aria-label="زيادة">+</button>
+      <input id="adjIn" inputmode="decimal" value="${adj.val}" aria-label="الرصيد الجديد">
+      <button id="adjMinus" aria-label="نقص">−</button>
+    </div>
+    <div class="quick">${QUICK.map(q => `<button data-adjq="${q}"><span dir="ltr">+${fmt(q)}</span></button>`).join("")}</div>
+    <button class="btn" id="adjSave" style="background:linear-gradient(#F06292,#D81B60);color:#fff;font-weight:700">حفظ الرصيد</button>
+    <div class="note" id="adjNote"></div>`;
+}
+function setAdj(v) { adj.val = Math.max(0, Math.round(v * 100) / 100); $("adjIn").value = adj.val; }
+
+/* ---------- card detail (this month's payments) ---------- */
+let detailId = null;
+const $ = id => document.getElementById(id);
+function renderDetail() {
+  if (!detailId) return;
+  const a = findAcc(detailId);
+  if (!a) { closeDetail(); return; }
+  const list = monthTx(detailId), out = spentOf(detailId), inn = addedOf(detailId);
+  const isFixed = a.type === "fixed", isSav = a.type === "savings";
+  $("detail").innerHTML = `
+    <div class="sht"><div class="hd" style="flex:1"><div class="ic" style="${a.type === "flex" ? "background:var(--purpleSoft)" : ""}">${esc(a.emoji)}</div>
+      <div class="t"><b style="font-size:18px">${esc(a.name)}</b><small>معاملات ${monthLabel()}</small></div></div>
+      <button class="x" data-close="detail" aria-label="إغلاق">✕</button></div>
+    <div class="amt" style="margin-top:4px">${money(a.balance, a.balance < 0 ? "neg" : a.type === "flex" ? "flexc" : isSav ? "pos" : "")}
+      <small>${isFixed ? "متبقي من " + fmt(a.budget) + " " + CUR : isSav ? "/ " + fmt(a.budget) + " " + CUR : "الرصيد المتاح"}</small></div>
+    ${isFixed ? bar(a.balance, a.budget, a.balance <= 0 ? "var(--coral)" : "var(--pink)") : isSav ? bar(a.balance, a.budget, "var(--green)") : ""}
+    <div class="stats">
+      <div class="stat"><small>صُرف هذا الشهر</small>${money(out, "neg")}</div>
+      <div class="stat"><small>أُضيف هذا الشهر</small>${money(inn, "pos")}</div>
+    </div>
+    <div class="sec" style="margin:16px 0 4px"><h2 style="font-size:16px">${txLabel(list.length)}</h2><span>الأحدث أولاً</span></div>
+    <div class="hist">${list.map(h => txRow(h, true)).join("") || '<div class="empty">لا توجد معاملات لهذه البطاقة هذا الشهر بعد.</div>'}</div>
+    <div class="pills" style="margin-top:14px"><button class="pill in" data-open="add" data-id="${a.id}">إضافة +</button><button class="pill out" data-open="out" data-id="${a.id}">سحب −</button></div>`;
+}
+function openDetail(id) { detailId = id; renderDetail(); $("detailWrap").querySelector(".sheet").scrollTop = 0; $("detailWrap").classList.add("open"); }
+function closeDetail() { detailId = null; $("detailWrap").classList.remove("open"); }
+
+const renderAll = () => { renderHome(); renderAcc(); renderDetail(); if (cur !== "set") renderSet(); };
+let cur = "home";
+
+/* ---------- tabs ---------- */
+document.querySelectorAll(".tab").forEach(b => b.onclick = () => {
+  cur = b.dataset.v;
+  document.querySelectorAll(".tab").forEach(x => x.classList.toggle("on", x === b));
+  document.querySelectorAll(".view").forEach(v => v.classList.toggle("on", v.id === "v-" + cur));
+  $("fab").style.display = cur === "set" ? "none" : "";
+  if (cur === "set") renderSet();
+  window.scrollTo(0, 0);
+});
+
+/* ---------- add / withdraw sheet ---------- */
+const sheet = { mode:"out", id:null, amount:STEP };
+function drawSheet() {
+  document.querySelectorAll("#mode button").forEach(b => b.classList.toggle("on", b.dataset.m === sheet.mode));
+  const list = S.cards.map(c => c.id).concat("savings");
+  $("accs").innerHTML = list.map(id => { const a = findAcc(id);
+    return `<button data-acc="${id}" class="${id === sheet.id ? "on" : ""}">${esc(a.emoji)} ${esc(a.name)}</button>`; }).join("");
+  $("quick").innerHTML = QUICK.map(q => `<button data-q="${q}">${fmt(q)}</button>`).join("");
+  if (document.activeElement !== $("amount")) $("amount").value = sheet.amount;
+  $("noteIn").placeholder = sheet.mode === "add" ? "مثلاً: راتب، تحويل، هدية" : "مثلاً: غداء، بنزين، فاتورة الكهرباء";
+  const a = findAcc(sheet.id);
+  $("note").className = "note";
+  $("note").textContent = a ? "الرصيد الحالي: " + fmt(a.balance) + " " + CUR : "";
+}
+function openSheet(mode, id) {
+  sheet.mode = mode || "out";
+  sheet.id = id || (S.cards[0] ? S.cards[0].id : "savings");
+  sheet.amount = STEP;
+  $("noteIn").value = "";
+  drawSheet();
+  $("sheetWrap").classList.add("open");
+}
+const closeSheet = () => { $("sheetWrap").classList.remove("open"); document.activeElement && document.activeElement.blur(); };
+$("fab").onclick = () => openSheet("out");
+["dim", "x", "cancel"].forEach(i => $(i).onclick = closeSheet);
+$("mode").onclick = e => { const b = e.target.closest("button"); if (b) { sheet.mode = b.dataset.m; drawSheet(); } };
+$("accs").onclick = e => { const b = e.target.closest("button"); if (b) { sheet.id = b.dataset.acc; drawSheet(); } };
+$("quick").onclick = e => { const b = e.target.closest("button"); if (b) { sheet.amount = +b.dataset.q; $("amount").value = sheet.amount; } };
+$("plus").onclick = () => { sheet.amount = (+sheet.amount || 0) + STEP; $("amount").value = sheet.amount; };
+$("minus").onclick = () => { sheet.amount = Math.max(0, (+sheet.amount || 0) - STEP); $("amount").value = sheet.amount; };
+$("amount").oninput = e => { sheet.amount = parseFloat(e.target.value.replace(/[^\d.]/g, "")) || 0; };
+
+let undoSnap = null, toastT;
+$("go").onclick = () => {
+  const amt = +sheet.amount, isSav = sheet.id === "savings", a = isSav ? null : S.cards.find(c => c.id === sheet.id);
+  if (!isSav && !a) return;
+  const bal = isSav ? S.savings.balance : a.balance, name = isSav ? "حساب التوفير" : a.name;
+  if (!(amt > 0)) { $("note").className = "note err"; $("note").textContent = "أدخل مبلغًا أكبر من صفر"; return; }
+  if (sheet.mode === "out" && amt > bal) { $("note").className = "note err"; $("note").textContent = "المبلغ أكبر من الرصيد المتاح (" + fmt(bal) + " " + CUR + ")"; return; }
+  undoSnap = JSON.stringify(S);
+  const d = sheet.mode === "add" ? amt : -amt;
+  if (isSav) S.savings.balance += d; else a.balance += d;
+  const label = (sheet.mode === "add" ? (isSav ? "إيداع في " : "إضافة إلى ") : "سحب من ") + name;
+  const note = $("noteIn").value.trim().slice(0, 60);
+  S.history.unshift({ k: "t" + Date.now(), id: sheet.id, note, label, amount: d, ts: Date.now(), emoji: isSav ? "🏦" : a.emoji });
+  S.history = S.history.slice(0, 1500);
+  delete S.sample;
+  save(); renderAll(); closeSheet();
+  toast((note || label) + " · " + fmt(amt) + " " + CUR, true);
+};
+function toast(msg, canUndo) {
+  $("toastMsg").textContent = msg; $("undo").style.display = canUndo ? "" : "none";
+  $("toast").classList.add("show"); clearTimeout(toastT);
+  toastT = setTimeout(() => $("toast").classList.remove("show"), 4500);
+}
+$("undo").onclick = () => { if (undoSnap) { S = JSON.parse(undoSnap); undoSnap = null; save(); renderAll(); if (cur === "set") renderSet(); } $("toast").classList.remove("show"); };
+
+/* ---------- delegated clicks ---------- */
+function onClick(e) {
+  const o = e.target.closest("[data-open]");
+  if (o) return openSheet(o.dataset.open, o.dataset.id);
+  const cl = e.target.closest("[data-close]");
+  if (cl) return closeDetail();
+  const dt = e.target.closest("[data-deltx]");
+  if (dt) {
+    const h = S.history.find(x => x.k === dt.dataset.deltx); if (!h) return;
+    undoSnap = JSON.stringify(S);
+    if (h.id === "savings") S.savings.balance -= h.amount;
+    else { const c = S.cards.find(x => x.id === h.id); if (c) c.balance -= h.amount; }
+    S.history = S.history.filter(x => x !== h); delete S.sample;
+    save(); renderAll(); return toast("حُذفت المعاملة وأُعيد المبلغ", true);
+  }
+  const cd = e.target.closest("[data-card]");
+  if (cd) return openDetail(cd.dataset.card);
+  if (e.target.id === "all") { showAll = !showAll; return renderAcc(); }
+  const del = e.target.closest("[data-del]");
+  if (del) {
+    const c = S.cards.find(x => x.id === del.dataset.del);
+    undoSnap = JSON.stringify(S);
+    S.cards = S.cards.filter(x => x !== c); delete S.sample;
+    save(); renderAll(); renderSet(); return toast("حُذفت بطاقة " + c.name, true);
+  }
+  const ac = e.target.closest("[data-addcard]");
+  if (ac) {
+    const type = ac.dataset.addcard;
+    S.cards.push(type === "flex"
+      ? { id: "flex", name: "مرنة", emoji: "🔄", budget: 0, balance: 0, type }
+      : { id: "c" + Date.now(), name: "بطاقة جديدة", emoji: "💳", budget: 500, balance: 500, type });
+    delete S.sample; save(); renderAll(); renderSet(); return;
+  }
+  const ab = e.target.closest("[data-adj]");
+  if (ab) { adj.id = ab.dataset.adj; return renderAdj(); }
+  const aq = e.target.closest("[data-adjq]");
+  if (aq) return setAdj((parseFloat($("adjIn").value) || 0) + +aq.dataset.adjq);
+  if (e.target.id === "adjPlus") return setAdj((parseFloat($("adjIn").value) || 0) + STEP);
+  if (e.target.id === "adjMinus") return setAdj((parseFloat($("adjIn").value) || 0) - STEP);
+  if (e.target.id === "adjSave") {
+    const v = parseFloat(String($("adjIn").value).replace(/[^\d.]/g, ""));
+    if (!(v >= 0)) { $("adjNote").className = "note err"; $("adjNote").textContent = "أدخل رقمًا صحيحًا"; return; }
+    undoSnap = JSON.stringify(S);
+    if (adj.id === "savings") S.savings.balance = v; else S.cards.find(c => c.id === adj.id).balance = v;
+    delete S.sample; save(); renderAll(); renderSet();
+    return toast("تم تعديل رصيد " + findAcc(adj.id).name + " إلى " + fmt(v) + " " + CUR, true);
+  }
+  if (e.target.id === "newMonth") {
+    $("nmConfirm").innerHTML = '<div class="pills"><button class="pill in" id="nmYes">نعم، ابدأ</button><button class="pill out" id="nmNo">إلغاء</button></div>';
+    return;
+  }
+  if (e.target.id === "nmNo") { $("nmConfirm").innerHTML = ""; return; }
+  if (e.target.id === "nmYes") {
+    undoSnap = JSON.stringify(S);
+    const left = sum(fixed().filter(c => c.balance > 0), "balance");
+    if ($("carry").checked && left > 0) { S.savings.balance += left; S.history.unshift({ k: "t" + Date.now(), id: "savings", note: "المتبقي من الشهر الماضي", label: "إيداع في حساب التوفير", amount: left, ts: Date.now(), emoji: "🏦" }); }
+    fixed().forEach(c => { c.balance = c.budget; });
+    delete S.sample; save(); renderAll(); renderSet(); return toast("بدأ شهر جديد ✨", true);
+  }
+  if (e.target.id === "copy") {
+    const t = JSON.stringify(S); $("bk").value = t;
+    navigator.clipboard && navigator.clipboard.writeText(t).then(() => $("bkNote").textContent = "تم النسخ ✓", () => { $("bk").select(); $("bkNote").textContent = "حدّد النص وانسخه يدويًا"; });
+    return;
+  }
+  if (e.target.id === "restore") {
+    try { const d = JSON.parse($("bk").value); if (!Array.isArray(d.cards) || !d.savings) throw 0;
+      undoSnap = JSON.stringify(S); S = d; S.v = 2; S.history = S.history || []; save(); renderAll(); renderSet(); toast("تمت الاستعادة", true);
+    } catch (err) { $("bkNote").textContent = "النص غير صالح"; }
+    return;
+  }
+  if (e.target.id === "reset") {
+    undoSnap = JSON.stringify(S);
+    S = { v: 2, cards: [{ id:"flex", name:"مرنة", emoji:"🔄", budget:0, balance:0, type:"flex" }], savings: { balance:0, goal:10000 }, history: [] };
+    save(); renderAll(); renderSet(); return toast("تم المسح", true);
+  }
+}
+document.querySelector(".app").addEventListener("click", onClick);
+$("detailWrap").addEventListener("click", onClick);
+document.querySelector(".app").addEventListener("keydown", e => { if (e.key === "Enter" && e.target.matches(".card.tap")) openDetail(e.target.dataset.card); });
+
+/* settings edits: changing a budget keeps what you've already spent */
+document.querySelector(".app").addEventListener("change", e => {
+  const f = e.target.closest(".field[data-id]");
+  if (f) {
+    const c = S.cards.find(x => x.id === f.dataset.id), k = e.target.dataset.k;
+    if (k === "balance") c.balance = parseFloat(e.target.value) || 0;
+    else if (k === "budget") { const nb = parseFloat(e.target.value) || 0; c.balance += nb - c.budget; c.budget = nb; }
+    else if (e.target.value.trim()) c[k] = e.target.value.trim();
+  } else if (e.target.id === "goal") S.savings.goal = parseFloat(e.target.value) || 0;
+  else if (e.target.id === "sbal") S.savings.balance = parseFloat(e.target.value) || 0;
+  else return;
+  delete S.sample; save(); renderHome(); renderAcc(); renderAdj();
+});
+
+renderAll();
+}
+</script>
+</body>
+</html>
